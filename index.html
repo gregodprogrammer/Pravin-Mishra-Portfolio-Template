@@ -606,7 +606,25 @@
 
     </div>
   </footer>
+   <script>
+  // JavaScript to set today's date in DD Mon YYYY format
+  const today = new Date();
 
+  // Get day with leading zero (01–31)
+  const day = today.getDate().toString().padStart(2, '0');
+
+  // Get short month name (Jan, Feb, Mar, etc.)
+  const month = today.toLocaleString('default', { month: 'short' });
+
+  // Get full year
+  const year = today.getFullYear();
+
+  // Combine into "DD Mon YYYY" format
+  const formattedDate = `${day} ${month} ${year}`;
+
+  // Insert the date into the span
+  document.getElementById('deployDate').textContent = formattedDate;
+</script>
 
 
 </body>
